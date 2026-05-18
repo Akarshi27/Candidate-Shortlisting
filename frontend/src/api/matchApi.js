@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/match";
+const API = "https://candidate-shortlisting-97z5.onrender.com/api/match";
 
 export const matchCandidates = async (jobData) => {
 

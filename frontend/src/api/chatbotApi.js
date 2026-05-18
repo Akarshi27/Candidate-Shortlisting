@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API ="http://localhost:5000/api/chat";
+const API ="https://candidate-shortlisting-97z5.onrender.com/api/chat";
 
 export const sendMessageToAI = async (message) => {
 

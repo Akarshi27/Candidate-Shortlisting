@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:5000/api/candidates";
+const API = "https://candidate-shortlisting-97z5.onrender.com/api/candidates";
 
 export const addCandidate = async (candidateData) => {
   const response = await axios.post(API, candidateData);
